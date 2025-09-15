@@ -1,0 +1,125 @@
+<!-- ویژگی‌های برجسته -->
+<div style="background: linear-gradient(135deg, #e8f8f5 0%, #d1f2eb 100%); padding: 30px; border-radius: 15px; margin: 30px 0; border: 2px dashed #16a085;">
+<h3 style="color: #16a085; font-size: 24px; text-align: center; margin-bottom: 25px; font-weight: bold;">
+✨ ویژگی‌های منحصر به فرد ما
+</h3>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+<div style="background: white; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 4px solid #3498db;">
+<div style="font-size: 40px; color: #3498db; margin-bottom: 15px;">🎨</div>
+<h4 style="color: #2980b9; margin: 0 0 15px 0;">کیفیت بی‌نظیر</h4>
+<p style="margin: 0; color: #7f8c8d;">رنگ‌های زنده و ماندگار با جدیدترین دستگاه‌های چاپی</p>
+</div>
+
+<div style="background: white; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 4px solid #e74c3c;">
+<div style="font-size: 40px; color: #e74c3c; margin-bottom: 15px;">🎁</div>
+<h4 style="color: #c0392b; margin: 0 0 15px 0;">بسته‌بندی خاص</h4>
+<p style="margin: 0; color: #7f8c8d;">طراحی متفاوت برای درخشش محصول شما در بازار</p>
+</div>
+
+<div style="background: white; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 4px solid #f39c12;">
+<div style="font-size: 40px; color: #f39c12; margin-bottom: 15px;">⚡</div>
+<h4 style="color: #d35400; margin: 0 0 15px 0;">سرعت و دقت</h4>
+<p style="margin: 0; color: #7f8c8d;">قیمت مناسب با دقت فوق‌العاده در اجرا</p>
+</div>
+</div>
+</div>
+
+<!-- خدمات کلیدی -->
+<div style="background: linear-gradient(135deg, #f4ecf7 0%, #e8daef 100%); padding: 30px; border-radius: 15px; margin: 30px 0; border: 2px solid #9b59b6;">
+<h3 style="color: #8e44ad; font-size: 24px; text-align: center; margin-bottom: 25px; font-weight: bold;">
+🛠️ خدمات تخصصی ما
+</h3>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #e74c3c; font-size: 24px;">📦</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">چاپ روی همه سطوح</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #3498db; font-size: 24px;">🎁</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">بسته‌بندی حرفه‌ای</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #f39c12; font-size: 24px;">🎯</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">هدایای تبلیغاتی</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #16a085; font-size: 24px;">👕</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">چاپ پوشاک</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #9b59b6; font-size: 24px;">📇</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">کارت ویزیت</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+<span style="color: #d35400; font-size: 24px;">📢</span>
+<p style="margin: 10px 0 0 0; font-weight: bold;">تبلیغات محیطی</p>
+</div>
+</div>
+</div>
+
+<!-- فراخوان به اقدام -->
+<div style="background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%); padding: 30px; border-radius: 20px; text-align: center; margin: 30px 0; border: 3px solid #e17055;">
+<h3 style="color: #d63031; font-size: 28px; margin-bottom: 20px; font-weight: bold;">
+🚀 همین امروز دیده شوید!
+</h3>
+<p style="font-size: 20px; font-weight: bold; color: #2d3436; margin-bottom: 20px;">
+اگر می‌خوای برندت توی ذهن همه بمونه، وقتشه اقدام کنی!
+</p>
+<p style="font-size: 18px; color: #e17055; margin-bottom: 25px;">
+⚡ فرصت محدود! مشاوره رایگان + 10% تخفیف اولین سفارش
+</p>
+
+<!-- لینک مخفی با شماره تماس -->
+<a href="tel:+989900808158" style="display: inline-block; background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%); color: white; border: none; padding: 18px 40px; font-size: 20px; font-weight: bold; border-radius: 50px; cursor: pointer; box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4); transition: all 0.3s ease; text-decoration: none; margin: 10px;">
+📞 همین حالا تماس بگیر
+</a>
+
+<!-- لینک مخفی دوم برای واتساپ -->
+<a href="https://wa.me/989900808158?text=سلام،%20درباره%20خدمات%20چاپ%20سوال%20دارم" style="display: inline-block; background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); color: white; border: none; padding: 18px 40px; font-size: 20px; font-weight: bold; border-radius: 50px; cursor: pointer; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4); transition: all 0.3s ease; text-decoration: none; margin: 10px;">
+💬 پیام در واتساپ
+</a>
+
+</div>
+
+<!-- اطلاعات تماس -->
+<div style="background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%); color: white; padding: 35px; border-radius: 20px; margin: 30px 0; text-align: center;">
+<h3 style="font-size: 26px; margin-bottom: 25px; color: #ecf0f1;">📞 راه‌های ارتباط با ما</h3>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-bottom: 25px;">
+<div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.2);">
+<div style="font-size: 32px; margin-bottom: 15px;">📱</div>
+<h4 style="margin: 0 0 15px 0; color: #f39c12;">واتساپ</h4>
+<p style="margin: 0; direction: ltr; font-size: 18px; font-weight: bold;">09900808158</p>
+</div>
+
+<div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.2);">
+<div style="font-size: 32px; margin-bottom: 15px;">🏢</div>
+<h4 style="margin: 0 0 15px 0; color: #f39c12;">آدرس</h4>
+<p style="margin: 0; line-height: 1.6;">
+تهران - شادآباد - بازار آهن<br>
+مجتمع 17 شهریور - پاساژ Aب<br>
+طبقه دوم - پلاک 23
+</p>
+</div>
+</div>
+
+<div style="background: rgba(255,255,255,0.15); padding: 20px; border-radius: 12px; margin-top: 20px;">
+<p style="margin: 0; font-size: 18px; font-style: italic;">
+⏰ ساعت کاری: شنبه تا پنجشنبه 8:30 الی 17:30
+</p>
+</div>
+</div>
+
+<!-- فوتر -->
+<div style="text-align: center; margin-top: 40px; padding: 25px; background: linear-gradient(135deg, #ecf0f1 0%, #bdc3c7 100%); border-radius: 15px;">
+<p style="margin: 0; font-size: 16px; color: #2c3e50; font-weight: bold;">
+✨ طراحی و اجرا: مؤسسه چاپ و بسته‌بندی آرش ✨
+</p>
+<p style="margin: 10px 0 0 0; font-size: 14px; color: #7f8c8d;">
+ما زیبایی را به کسب‌وکار شما هدیه می‌دهیم...
+</p>
+</div>
+
+</div>
